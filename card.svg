@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none" role="img" aria-label="名刺: Naoya Uemura, Architect, IBM Japan" xmlns:c2pa="http://c2pa.org/manifest">
+  <title>Naoya Uemura — Architect, IBM Japan</title>
+  <defs>
+    <clipPath id="c-clip"><rect x="1" y="1" width="638" height="358" rx="10"/></clipPath>
+  </defs>
+
+  <!-- Card body -->
+  <rect x="1" y="1" width="638" height="358" rx="10" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <rect x="1" y="1" width="5" height="358" fill="#0F2D5C" clip-path="url(#c-clip)"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Noto Sans JP', Roboto, Helvetica, Arial, sans-serif">
+    <!-- ▼ 会社アイコン: この <g> の中身を自社ロゴの SVG パスに差し替え可 (44×44 の枠) -->
+    <g transform="translate(44 38)">
+      <rect x="0.5" y="0.5" width="43" height="43" rx="6" stroke="#0F2D5C"/>
+      <text x="22" y="28" text-anchor="middle" fill="#0F2D5C" font-size="15" font-weight="700" letter-spacing="0.5">NU</text>
+    </g>
+    <text x="102" y="56" fill="#111827" font-size="16" font-weight="700" letter-spacing="0.4">IBM Japan</text>
+    <text x="102" y="75" fill="#4B5563" font-size="11.5" letter-spacing="0.4">AI Native Product Studio</text>
+
+    <!-- ▼ 肩書き・名前 -->
+    <text x="44" y="128" fill="#4B5563" font-size="12.5" letter-spacing="0.6">Architect</text>
+    <text x="44" y="168" fill="#111827" font-size="34" font-weight="700" letter-spacing="1.2">Naoya Uemura</text>
+
+    <rect x="44" y="192" width="556" height="1" fill="#E5E7EB"/>
+
+    <!-- ▼ 連絡先 (画像なのでクリック不可。リンクは README 側に置く) -->
+    <g font-size="9" fill="#9CA3AF" letter-spacing="1.2">
+      <text x="44" y="223">GITHUB</text><text x="44" y="245">EMAIL</text><text x="44" y="267">HOURS</text>
+    </g>
+    <g font-size="11" fill="#1F2937" letter-spacing="0.3">
+      <text x="104" y="223">github.com/ibm-naoya-uemura</text>
+      <text x="104" y="245">Naoya.Uemura@ibm.com</text>
+      <text x="104" y="267">9:00–9:00</text>
+    </g>
+
+    <rect x="44" y="296" width="556" height="1" fill="#E5E7EB"/>
+    <text x="44" y="320" font-size="7.5" fill="#9CA3AF" letter-spacing="0.5">この名刺は古紙配合率0%の再生トークンを使用しています。</text>
+  </g>
+
+  <!-- 31秒に一度、約0.12秒だけ表示 (narusenia/ai-slop-badge, Public Domain) -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.994;0.998" dur="31s" calcMode="discrete" repeatCount="indefinite"/>
+    <svg x="365" y="240" width="235" height="31.15" viewBox="0 0 332 44" fill="none">
+
+
+        <defs>
+          <!-- Animated iridescent border gradient -->
+          <linearGradient id="b-aurora-border" x1="0" y1="0" x2="332" y2="44" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#818CF8">
+              <animate attributeName="stop-color" values="#818CF8;#EC4899;#22D3EE;#A855F7;#818CF8" dur="6s" repeatCount="indefinite"/>
+            </stop>
+            <stop offset="35%" stop-color="#C084FC">
+              <animate attributeName="stop-color" values="#C084FC;#22D3EE;#818CF8;#F472B6;#C084FC" dur="6s" repeatCount="indefinite"/>
+            </stop>
+            <stop offset="70%" stop-color="#F472B6">
+              <animate attributeName="stop-color" values="#F472B6;#A855F7;#38BDF8;#818CF8;#F472B6" dur="6s" repeatCount="indefinite"/>
+            </stop>
+            <stop offset="100%" stop-color="#38BDF8">
+              <animate attributeName="stop-color" values="#38BDF8;#818CF8;#EC4899;#22D3EE;#38BDF8" dur="6s" repeatCount="indefinite"/>
+            </stop>
+          </linearGradient>
+
+          <!-- Deep obsidian-indigo glass background -->
+          <linearGradient id="b-bg-glass" x1="0" y1="0" x2="332" y2="44" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#0D0821"/>
+            <stop offset="50%" stop-color="#140D32"/>
+            <stop offset="100%" stop-color="#0B132B"/>
+          </linearGradient>
+
+          <!-- Top glass specular highlight -->
+          <linearGradient id="b-top-sheen" x1="0" y1="2" x2="0" y2="22" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+            <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+          </linearGradient>
+
+          <!-- Ambient mesh glow blobs -->
+          <radialGradient id="b-blob-violet" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0%" stop-color="#A855F7" stop-opacity="0.55"/>
+            <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="b-blob-pink" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0%" stop-color="#EC4899" stop-opacity="0.45"/>
+            <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="b-blob-cyan" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.42"/>
+            <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+          </radialGradient>
+
+          <!-- Sparkle gradient -->
+          <linearGradient id="b-sparkle-grad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#FDE68A"/>
+            <stop offset="45%" stop-color="#F472B6"/>
+            <stop offset="100%" stop-color="#38BDF8"/>
+          </linearGradient>
+
+          <!-- Text vertical sheen -->
+          <linearGradient id="b-title-grad" x1="0" y1="10" x2="0" y2="34" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#FFFFFF"/>
+            <stop offset="65%" stop-color="#EDE9FE"/>
+            <stop offset="100%" stop-color="#C4B5FD"/>
+          </linearGradient>
+
+          <!-- Right chip gradient -->
+          <linearGradient id="b-chip-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#6366F1" stop-opacity="0.32"/>
+            <stop offset="50%" stop-color="#A855F7" stop-opacity="0.28"/>
+            <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.32"/>
+          </linearGradient>
+          <linearGradient id="b-chip-border" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#C084FC" stop-opacity="0.7"/>
+            <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.7"/>
+          </linearGradient>
+
+          <!-- Diagonal sweeping shimmer -->
+          <linearGradient id="b-shimmer-beam" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+            <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+            <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+          </linearGradient>
+
+          <!-- Glow filters -->
+          <filter id="b-glow-soft" x="-50%" y="-50%" width="200%" height="200%">
+            <feGaussianBlur stdDeviation="2.4" result="blur"/>
+            <feMerge>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+          </filter>
+          <filter id="b-glow-dot" x="-100%" y="-100%" width="300%" height="300%">
+            <feGaussianBlur stdDeviation="2" result="blur"/>
+            <feMerge>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+          </filter>
+
+          <clipPath id="b-pill-clip">
+            <rect x="2" y="2" width="328" height="40" rx="20"/>
+          </clipPath>
+        </defs>
+
+        <!-- Outer subtle aura stroke -->
+        <rect x="0.75" y="0.75" width="330.5" height="42.5" rx="21.25" stroke="url(#b-aurora-border)" stroke-width="1.5" stroke-opacity="0.45"/>
+
+        <!-- Main pill body -->
+        <rect x="2" y="2" width="328" height="40" rx="20" fill="url(#b-bg-glass)"/>
+
+        <!-- Clipped internal lighting & mesh blobs -->
+        <g clip-path="url(#b-pill-clip)">
+          <ellipse cx="46" cy="24" rx="56" ry="30" fill="url(#b-blob-violet)">
+            <animate attributeName="cx" values="46;64;46" dur="7s" repeatCount="indefinite"/>
+          </ellipse>
+          <ellipse cx="165" cy="40" rx="70" ry="26" fill="url(#b-blob-pink)">
+            <animate attributeName="cx" values="165;142;165" dur="8s" repeatCount="indefinite"/>
+          </ellipse>
+          <ellipse cx="272" cy="14" rx="64" ry="28" fill="url(#b-blob-cyan)">
+            <animate attributeName="cx" values="272;252;272" dur="6.5s" repeatCount="indefinite"/>
+          </ellipse>
+
+          <!-- Subtle dotted grid texture -->
+          <g opacity="0.14" fill="#E9D5FF">
+            <circle cx="88" cy="10" r="0.8"/>
+            <circle cx="104" cy="10" r="0.8"/>
+            <circle cx="120" cy="10" r="0.8"/>
+            <circle cx="136" cy="10" r="0.8"/>
+            <circle cx="152" cy="10" r="0.8"/>
+            <circle cx="168" cy="10" r="0.8"/>
+            <circle cx="184" cy="10" r="0.8"/>
+            <circle cx="96" cy="34" r="0.8"/>
+            <circle cx="112" cy="34" r="0.8"/>
+            <circle cx="128" cy="34" r="0.8"/>
+            <circle cx="144" cy="34" r="0.8"/>
+            <circle cx="160" cy="34" r="0.8"/>
+            <circle cx="176" cy="34" r="0.8"/>
+          </g>
+
+          <!-- Top glass reflection -->
+          <rect x="2" y="2" width="328" height="19" rx="18" fill="url(#b-top-sheen)"/>
+
+          <!-- Animated holographic shimmer sweep -->
+          <g opacity="0.9">
+            <rect x="-90" y="-10" width="70" height="70" transform="skewX(-24)" fill="url(#b-shimmer-beam)">
+              <animate attributeName="x" values="-110;420;420" keyTimes="0;0.38;1" dur="4.2s" repeatCount="indefinite"/>
+            </rect>
+          </g>
+        </g>
+
+        <!-- Crisp animated border -->
+        <rect x="2" y="2" width="328" height="40" rx="20" stroke="url(#b-aurora-border)" stroke-width="1.6"/>
+
+        <!-- Left AI Sparkle Cluster (4-point stars, centered vertically at y=22) -->
+        <g filter="url(#b-glow-soft)" transform="translate(0, 2)">
+          <!-- Main 4-point star -->
+          <path d="M26 11.5 C26.6 17.5 28.5 19.4 34.5 20 C28.5 20.6 26.6 22.5 26 28.5 C25.4 22.5 23.5 20.6 17.5 20 C23.5 19.4 25.4 17.5 26 11.5 Z" fill="url(#b-sparkle-grad)">
+            <animate attributeName="opacity" values="1;0.78;1" dur="2.6s" repeatCount="indefinite"/>
+          </path>
+          <!-- Upper-right companion star -->
+          <path d="M36 11 C36.3 13.6 37.1 14.4 39.7 14.7 C37.1 15 36.3 15.8 36 18.4 C35.7 15.8 34.9 15 32.3 14.7 C34.9 14.4 35.7 13.6 36 11 Z" fill="#FDE68A">
+            <animate attributeName="opacity" values="0.95;0.35;0.95" dur="2.1s" repeatCount="indefinite"/>
+          </path>
+          <!-- Lower-right micro star -->
+          <path d="M35.5 25 C35.7 26.8 36.3 27.4 38.1 27.6 C36.3 27.8 35.7 28.4 35.5 30.2 C35.3 28.4 34.7 27.8 32.9 27.6 C34.7 27.4 35.3 26.8 35.5 25 Z" fill="#67E8F9">
+            <animate attributeName="opacity" values="0.4;1;0.4" dur="1.9s" repeatCount="indefinite"/>
+          </path>
+        </g>
+
+        <!-- Main Label -->
+        <text x="129" y="26.8" text-anchor="middle" fill="url(#b-title-grad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="1.15">CERTIFIED AI SLOP</text>
+
+        <!-- Right Frosted Status Pill -->
+        <rect x="220" y="10" width="100" height="24" rx="12" fill="url(#b-chip-bg)" stroke="url(#b-chip-border)" stroke-width="1"/>
+        <!-- Pulsing live AI dot -->
+        <circle cx="233" cy="22" r="3.2" fill="#22D3EE" filter="url(#b-glow-dot)">
+          <animate attributeName="opacity" values="1;0.4;1" dur="1.8s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="233" cy="22" r="1.5" fill="#ECFEFF"/>
+        <text x="277" y="25.8" text-anchor="middle" fill="#F5F3FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.75">100% VIBES</text>
+    </svg>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5NTMzYmUxMC03ZWMyLTQ3ZTUtYTg1NC01NzEyYjlkNjNhMTcAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKyAHlz5RVWt/V+dzxF4dfUAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5ZjY1ODVhYy00ZjhiLTQwZTUtYWRkNC1hMTg0NGY3OTA1ZmZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo+pe0t9/coHLT+ZcHbUyI0AAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggS5cVU9QW08xyc2gFda1PI8rCoBEi9i+yS9FkhftFO/CkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDEZU8rYV376SKLnBOLFzwAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIH04VcIOUi11IHLck2Gls1l00Jst+5IYhB/x/pQH0OD9ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS9SZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjk1MzNiZTEwLTdlYzItNDdlNS1hODU0LTU3MTJiOWQ2M2ExNy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjYzMDRiOTBhLTk0ODItNDA5OS1hYzU2LWY2MmEwNGNjMTcwYnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBLlxVT1BbTzHJzaAV1rU8jysKgESL2L7JL0WSF+0U78KJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggbEA+11MLWSLRT3w3uiqggPpgtYnbGzZC8uxmnuImgbSiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggLOsPVRqt/GQteYkr5CdjSopEhwPfVoPcsLwLuJRCE890Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNqXy1tLd/CD0ybrWyDkZcZyKbzfk7+ZWcm6lovuJ5krwxw0Hyl4Hd6AUfdsZPdLDf/lDORg4NgiLz1cZJ3H//4=</c2pa:manifest></metadata></svg>
